@@ -1,0 +1,42 @@
+{
+  "version": "1.0-custom",
+  "notes": [
+    "Copy this file and add your preferred marker definitions.",
+    "Each rule can use rsid+derived or position+derived.",
+    "Confidence improves with more tested markers and fewer conflicts."
+  ],
+  "y": [
+    {
+      "name": "R-M207",
+      "description": "Example Y backbone rule",
+      "markers": [
+        { "rsid": "rs2032658", "derived": "G" }
+      ]
+    },
+    {
+      "name": "R1b-M343",
+      "description": "Example Y sub-branch rule",
+      "markers": [
+        { "rsid": "rs9786184", "derived": "A" }
+      ]
+    }
+  ],
+  "mt": [
+    {
+      "name": "H (mtDNA)",
+      "description": "Example broad mtDNA rule",
+      "markers": [
+        { "position": 7028, "derived": "C" }
+      ]
+    },
+    {
+      "name": "U (mtDNA)",
+      "description": "Example broad mtDNA rule with multi-marker support",
+      "markers": [
+        { "position": 11467, "derived": "G" },
+        { "position": 12308, "derived": "G" },
+        { "position": 12372, "derived": "A" }
+      ]
+    }
+  ]
+}
